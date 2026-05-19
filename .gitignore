@@ -1,0 +1,15 @@
+# Private planning docs — not part of the public site
+CLAUDE.md
+PROJECT_SPEC.md
+DESIGN_SYSTEM.md
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
